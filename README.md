@@ -14,12 +14,12 @@ x install qq
 
 ## Code insight
 
-Total: **10,890** lines of code across **78** files in the top 5 languages.
+Total: **11,986** lines of code across **85** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 10,248 | 760 | 1,422 | 72 |
-| Sh | 342 | 63 | 89 | 1 |
+| Go | 11,292 | 787 | 1,480 | 79 |
+| Sh | 394 | 64 | 100 | 1 |
 | Html | 56 | 0 | 1 | 1 |
 | Hcl | 54 | 0 | 16 | 2 |
 | Yaml | 44 | 6 | 0 | 2 |
@@ -32,27 +32,27 @@ Total: **10,890** lines of code across **78** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.0` (2026-11-02)
-- **Last commit**: 2026-11-06
+- **Last commit**: 2026-12-04
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 742 · **Forks**: 25 · **Open issues**: 55 · **Contributors**: 10
+- **Stars**: 743 · **Forks**: 25 · **Open issues**: 55 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 46 · **Open PRs**: 5 · **Closed issues**: 32 · **Open issues**: 23 · **Commits**: 117
+- **Releases**: 16 · **Merged PRs**: 48 · **Open PRs**: 3 · **Closed issues**: 44 · **Open issues**: 11 · **Commits**: 119
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 3 | 4 | 5 | 20 | 3 |
-| last60d | 2026-10-03 | 1 | 7 | 4 | 7 | 20 | 13 |
-| 90d | 2026-09-03 | 2 | 11 | 4 | 11 | 21 | 17 |
-| last180d | 2026-06-05 | 2 | 16 | 5 | 13 | 21 | 20 |
-| 360d | 2025-12-07 | 4 | 21 | 5 | 18 | 21 | 40 |
-| last720d | 2024-12-12 | 8 | 32 | 5 | 21 | 22 | 62 |
+| 30d | 2026-11-04 | 0 | 3 | 2 | 1 | 1 | 5 |
+| last60d | 2026-10-05 | 1 | 9 | 2 | 18 | 8 | 15 |
+| 90d | 2026-09-05 | 2 | 13 | 2 | 23 | 9 | 19 |
+| last180d | 2026-06-07 | 2 | 18 | 3 | 25 | 9 | 22 |
+| 360d | 2025-12-09 | 4 | 23 | 3 | 30 | 9 | 42 |
+| last720d | 2024-12-14 | 8 | 34 | 3 | 33 | 10 | 64 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for qq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:07:18Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:24:23Z._
