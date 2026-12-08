@@ -47,12 +47,12 @@ Total: **11,986** lines of code across **85** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 2 | 2 | 1 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 9 | 2 | 18 | 8 | 0 |
-| 90d | 2026-09-07 | 2 | 13 | 2 | 23 | 9 | 0 |
-| last180d | 2026-06-09 | 2 | 18 | 3 | 25 | 9 | 0 |
-| 360d | 2025-12-11 | 4 | 23 | 3 | 30 | 9 | 0 |
-| last720d | 2024-12-16 | 8 | 34 | 3 | 33 | 10 | 64 |
+| 30d | 2026-11-08 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-09 | 1 | 8 | 2 | 18 | 8 | 13 |
+| 90d | 2026-09-09 | 2 | 13 | 2 | 23 | 9 | 19 |
+| last180d | 2026-06-11 | 2 | 18 | 3 | 25 | 9 | 22 |
+| 360d | 2025-12-13 | 4 | 23 | 3 | 30 | 9 | 42 |
+| last720d | 2024-12-18 | 8 | 34 | 3 | 33 | 10 | 64 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for qq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:28:06Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:13:59Z._
