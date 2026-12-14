@@ -41,18 +41,18 @@ Total: **12,193** lines of code across **86** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 50 · **Open PRs**: 0 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 121
+- **Releases**: 16 · **Merged PRs**: 50 · **Open PRs**: 4 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 121
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-14 | 1 | 8 | 0 | 17 | 9 | 15 |
-| 90d | 2026-09-14 | 2 | 14 | 0 | 23 | 10 | 21 |
-| last180d | 2026-06-16 | 2 | 20 | 0 | 25 | 10 | 24 |
-| 360d | 2025-12-18 | 4 | 25 | 0 | 30 | 10 | 44 |
-| last720d | 2024-12-23 | 8 | 36 | 0 | 33 | 11 | 66 |
+| 30d | 2026-11-14 | 0 | 3 | 4 | 0 | 1 | 4 |
+| last60d | 2026-10-15 | 1 | 8 | 4 | 17 | 9 | 15 |
+| 90d | 2026-09-15 | 2 | 14 | 4 | 23 | 10 | 21 |
+| last180d | 2026-06-17 | 2 | 20 | 4 | 25 | 10 | 24 |
+| 360d | 2025-12-19 | 4 | 25 | 4 | 30 | 10 | 44 |
+| last720d | 2024-12-24 | 8 | 36 | 4 | 33 | 11 | 66 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for qq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:26:20Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:22:57Z._
