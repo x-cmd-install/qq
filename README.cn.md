@@ -14,15 +14,15 @@ x install qq
 
 ## 代码洞察
 
-合计: **12,507** 行代码（覆盖前 5 种语言、共 **89** 个文件）。
+合计: **14,656** 行代码（覆盖前 5 种语言、共 **100** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 11,811 | 796 | 1,518 | 83 |
+| Go | 13,628 | 810 | 1,586 | 93 |
 | Sh | 394 | 64 | 100 | 1 |
+| Yaml | 363 | 11 | 2 | 3 |
 | Html | 56 | 0 | 1 | 1 |
 | Hcl | 54 | 0 | 16 | 2 |
-| Yaml | 44 | 6 | 0 | 2 |
 
 ## 源代码
 
@@ -31,8 +31,8 @@ x install qq
 
 ## 发布
 
-- **最新版本**: `v0.5.0` (2026-11-02)
-- **最近提交**: 2026-12-16
+- **最新版本**: `v0.6.0` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 7 个
 
 ## 流行度
@@ -41,30 +41,30 @@ x install qq
 
 ## 累计统计
 
-- **发布数**: 16 · **已合并 PR**: 52 · **开放 PR**: 5 · **已关闭 issue**: 45 · **开放 issue**: 12 · **提交数**: 123
+- **发布数**: 17 · **已合并 PR**: 53 · **开放 PR**: 3 · **已关闭 issue**: 45 · **开放 issue**: 12 · **提交数**: 125
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 5 | 5 | 0 | 2 | 6 |
-| last60d | 2026-10-18 | 1 | 10 | 5 | 18 | 9 | 17 |
-| 90d | 2026-09-18 | 2 | 16 | 5 | 24 | 10 | 23 |
-| last180d | 2026-06-20 | 2 | 22 | 5 | 26 | 10 | 26 |
-| 360d | 2025-12-22 | 4 | 27 | 5 | 31 | 10 | 46 |
-| last720d | 2024-12-27 | 8 | 38 | 5 | 34 | 11 | 68 |
+| 30d | 2026-11-18 | 1 | 6 | 3 | 0 | 2 | 8 |
+| last60d | 2026-10-19 | 2 | 11 | 3 | 18 | 9 | 19 |
+| 90d | 2026-09-19 | 3 | 17 | 3 | 24 | 10 | 25 |
+| last180d | 2026-06-21 | 3 | 23 | 3 | 26 | 10 | 28 |
+| 360d | 2025-12-23 | 5 | 28 | 3 | 31 | 10 | 48 |
+| last720d | 2024-12-28 | 9 | 39 | 3 | 34 | 11 | 68 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/JFryy/qq/releases/download/v0.5.0/checksums.txt) | 570 B | `other` |
-| [qq-v0.5.0-darwin-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-darwin-amd64.tar.gz) | 13.4 MiB | `native/darwin/x64` |
-| [qq-v0.5.0-darwin-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-darwin-arm64.tar.gz) | 11.9 MiB | `native/darwin/arm64` |
-| [qq-v0.5.0-linux-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-linux-amd64.tar.gz) | 13.1 MiB | `native/linux/x64` |
-| [qq-v0.5.0-linux-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-linux-arm64.tar.gz) | 11.3 MiB | `native/linux/arm64` |
-| [qq-v0.5.0-windows-amd64.zip](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-windows-amd64.zip) | 13.4 MiB | `native/win/x64` |
-| [qq-v0.5.0-windows-arm64.zip](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-windows-arm64.zip) | 11.4 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/JFryy/qq/releases/download/v0.6.0/checksums.txt) | 570 B | `other` |
+| [qq-v0.6.0-darwin-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-darwin-amd64.tar.gz) | 14.1 MiB | `native/darwin/x64` |
+| [qq-v0.6.0-darwin-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-darwin-arm64.tar.gz) | 12.6 MiB | `native/darwin/arm64` |
+| [qq-v0.6.0-linux-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-amd64.tar.gz) | 13.8 MiB | `native/linux/x64` |
+| [qq-v0.6.0-linux-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
+| [qq-v0.6.0-windows-amd64.zip](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-windows-amd64.zip) | 14.2 MiB | `native/win/x64` |
+| [qq-v0.6.0-windows-arm64.zip](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-windows-arm64.zip) | 12.1 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ qq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T07:49:53Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:12:46Z._

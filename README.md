@@ -14,15 +14,15 @@ x install qq
 
 ## Code insight
 
-Total: **12,507** lines of code across **89** files in the top 5 languages.
+Total: **14,656** lines of code across **100** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,811 | 796 | 1,518 | 83 |
+| Go | 13,628 | 810 | 1,586 | 93 |
 | Sh | 394 | 64 | 100 | 1 |
+| Yaml | 363 | 11 | 2 | 3 |
 | Html | 56 | 0 | 1 | 1 |
 | Hcl | 54 | 0 | 16 | 2 |
-| Yaml | 44 | 6 | 0 | 2 |
 
 ## Source
 
@@ -31,8 +31,8 @@ Total: **12,507** lines of code across **89** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.5.0` (2026-11-02)
-- **Last commit**: 2026-12-16
+- **Latest**: `v0.6.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 7
 
 ## Popularity
@@ -41,30 +41,30 @@ Total: **12,507** lines of code across **89** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 52 · **Open PRs**: 5 · **Closed issues**: 45 · **Open issues**: 12 · **Commits**: 123
+- **Releases**: 17 · **Merged PRs**: 53 · **Open PRs**: 3 · **Closed issues**: 45 · **Open issues**: 12 · **Commits**: 125
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 5 | 5 | 0 | 2 | 6 |
-| last60d | 2026-10-18 | 1 | 10 | 5 | 18 | 9 | 17 |
-| 90d | 2026-09-18 | 2 | 16 | 5 | 24 | 10 | 23 |
-| last180d | 2026-06-20 | 2 | 22 | 5 | 26 | 10 | 26 |
-| 360d | 2025-12-22 | 4 | 27 | 5 | 31 | 10 | 46 |
-| last720d | 2024-12-27 | 8 | 38 | 5 | 34 | 11 | 68 |
+| 30d | 2026-11-18 | 1 | 6 | 3 | 0 | 2 | 8 |
+| last60d | 2026-10-19 | 2 | 11 | 3 | 18 | 9 | 19 |
+| 90d | 2026-09-19 | 3 | 17 | 3 | 24 | 10 | 25 |
+| last180d | 2026-06-21 | 3 | 23 | 3 | 26 | 10 | 28 |
+| 360d | 2025-12-23 | 5 | 28 | 3 | 31 | 10 | 48 |
+| last720d | 2024-12-28 | 9 | 39 | 3 | 34 | 11 | 68 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/JFryy/qq/releases/download/v0.5.0/checksums.txt) | 570 B | `other` |
-| [qq-v0.5.0-darwin-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-darwin-amd64.tar.gz) | 13.4 MiB | `native/darwin/x64` |
-| [qq-v0.5.0-darwin-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-darwin-arm64.tar.gz) | 11.9 MiB | `native/darwin/arm64` |
-| [qq-v0.5.0-linux-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-linux-amd64.tar.gz) | 13.1 MiB | `native/linux/x64` |
-| [qq-v0.5.0-linux-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-linux-arm64.tar.gz) | 11.3 MiB | `native/linux/arm64` |
-| [qq-v0.5.0-windows-amd64.zip](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-windows-amd64.zip) | 13.4 MiB | `native/win/x64` |
-| [qq-v0.5.0-windows-arm64.zip](https://github.com/JFryy/qq/releases/download/v0.5.0/qq-v0.5.0-windows-arm64.zip) | 11.4 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/JFryy/qq/releases/download/v0.6.0/checksums.txt) | 570 B | `other` |
+| [qq-v0.6.0-darwin-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-darwin-amd64.tar.gz) | 14.1 MiB | `native/darwin/x64` |
+| [qq-v0.6.0-darwin-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-darwin-arm64.tar.gz) | 12.6 MiB | `native/darwin/arm64` |
+| [qq-v0.6.0-linux-amd64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-amd64.tar.gz) | 13.8 MiB | `native/linux/x64` |
+| [qq-v0.6.0-linux-arm64.tar.gz](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
+| [qq-v0.6.0-windows-amd64.zip](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-windows-amd64.zip) | 14.2 MiB | `native/win/x64` |
+| [qq-v0.6.0-windows-arm64.zip](https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-windows-arm64.zip) | 12.1 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for qq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:49:51Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:12:45Z._
