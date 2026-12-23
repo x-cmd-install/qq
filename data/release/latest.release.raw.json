@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 570,
       "digest": "sha256:d7333539a48d8bea70bbca8174a74f07f796d293f49ebdd38f8948af370d5ba2",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-17T19:09:05Z",
       "updated_at": "2026-12-17T19:09:05Z",
       "browser_download_url": "https://github.com/JFryy/qq/releases/download/v0.6.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 14831543,
       "digest": "sha256:a8db07daf70bdd3843619b478450e124ac35d2302c30d039ec2cf917df33537c",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-17T19:09:03Z",
       "updated_at": "2026-12-17T19:09:04Z",
       "browser_download_url": "https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-darwin-amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 13202387,
       "digest": "sha256:f63ee2d6bce43b2eef098ddda2aa324e4506f7142cf78719623cdd1a567492f3",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T19:09:03Z",
       "updated_at": "2026-12-17T19:09:04Z",
       "browser_download_url": "https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-darwin-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 14481499,
       "digest": "sha256:6581e85234e5faa45dae3772490ec25389d5ed3ae026327b8299423d89e761ef",
-      "download_count": 105,
+      "download_count": 120,
       "created_at": "2026-12-17T19:09:03Z",
       "updated_at": "2026-12-17T19:09:04Z",
       "browser_download_url": "https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12524334,
       "digest": "sha256:0fa741cb628490dc146e0c494d65adfcafef190b8511ca227602e4478db1bc98",
-      "download_count": 36,
+      "download_count": 39,
       "created_at": "2026-12-17T19:09:03Z",
       "updated_at": "2026-12-17T19:09:04Z",
       "browser_download_url": "https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-arm64.tar.gz"
