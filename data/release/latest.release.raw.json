@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 14481499,
       "digest": "sha256:6581e85234e5faa45dae3772490ec25389d5ed3ae026327b8299423d89e761ef",
-      "download_count": 165,
+      "download_count": 194,
       "created_at": "2026-12-17T19:09:03Z",
       "updated_at": "2026-12-17T19:09:04Z",
       "browser_download_url": "https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12524334,
       "digest": "sha256:0fa741cb628490dc146e0c494d65adfcafef190b8511ca227602e4478db1bc98",
-      "download_count": 48,
+      "download_count": 52,
       "created_at": "2026-12-17T19:09:03Z",
       "updated_at": "2026-12-17T19:09:04Z",
       "browser_download_url": "https://github.com/JFryy/qq/releases/download/v0.6.0/qq-v0.6.0-linux-arm64.tar.gz"
