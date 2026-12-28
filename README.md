@@ -37,22 +37,22 @@ Total: **14,656** lines of code across **100** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 743 · **Forks**: 26 · **Open issues**: 57 · **Contributors**: 11
+- **Stars**: 743 · **Forks**: 27 · **Open issues**: 57 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 53 · **Open PRs**: 4 · **Closed issues**: 45 · **Open issues**: 12 · **Commits**: 125
+- **Releases**: 17 · **Merged PRs**: 53 · **Open PRs**: 5 · **Closed issues**: 45 · **Open issues**: 12 · **Commits**: 125
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 6 | 4 | 0 | 2 | 6 |
-| last60d | 2026-10-28 | 2 | 9 | 4 | 18 | 9 | 12 |
-| 90d | 2026-09-28 | 3 | 17 | 4 | 24 | 10 | 21 |
-| last180d | 2026-06-30 | 3 | 23 | 4 | 26 | 10 | 28 |
-| 360d | 2026-01-01 | 5 | 28 | 4 | 31 | 10 | 48 |
-| last720d | 2025-01-06 | 9 | 39 | 4 | 34 | 11 | 68 |
+| 30d | 2026-11-28 | 1 | 6 | 5 | 0 | 2 | 6 |
+| last60d | 2026-10-29 | 2 | 9 | 5 | 18 | 9 | 12 |
+| 90d | 2026-09-29 | 3 | 17 | 5 | 24 | 10 | 21 |
+| last180d | 2026-07-01 | 3 | 23 | 5 | 26 | 10 | 28 |
+| 360d | 2026-01-02 | 5 | 28 | 5 | 31 | 10 | 48 |
+| last720d | 2025-01-07 | 9 | 39 | 5 | 34 | 11 | 68 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for qq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:42:59Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:13:41Z._
