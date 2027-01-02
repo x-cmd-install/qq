@@ -37,7 +37,7 @@ Total: **14,656** lines of code across **100** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 743 · **Forks**: 28 · **Open issues**: 57 · **Contributors**: 11
+- **Stars**: 744 · **Forks**: 28 · **Open issues**: 57 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **14,656** lines of code across **100** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 6 | 6 | 0 | 2 | 6 |
-| last60d | 2026-11-02 | 2 | 9 | 6 | 18 | 9 | 12 |
-| 90d | 2026-10-03 | 2 | 13 | 6 | 20 | 9 | 21 |
-| last180d | 2026-07-05 | 3 | 23 | 6 | 26 | 10 | 28 |
-| 360d | 2026-01-06 | 5 | 28 | 6 | 31 | 10 | 48 |
-| last720d | 2025-01-11 | 9 | 39 | 6 | 34 | 11 | 68 |
+| 30d | 2026-12-03 | 1 | 5 | 6 | 0 | 2 | 6 |
+| last60d | 2026-11-03 | 1 | 8 | 6 | 1 | 3 | 12 |
+| 90d | 2026-10-04 | 2 | 13 | 6 | 20 | 9 | 21 |
+| last180d | 2026-07-06 | 3 | 23 | 6 | 26 | 10 | 28 |
+| 360d | 2026-01-07 | 5 | 28 | 6 | 31 | 10 | 48 |
+| last720d | 2025-01-12 | 9 | 39 | 6 | 34 | 11 | 68 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for qq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:43:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:04:36Z._
